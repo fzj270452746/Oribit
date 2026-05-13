@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xcodebuild -project Oribit.xcodeproj -scheme Oribit -destination 'generic/platform=iOS Simulator' -configuration Debug -sdk iphonesimulator clean build)",
+      "Bash(xcodebuild -project Oribit.xcodeproj -scheme Oribit -destination 'generic/platform=iOS Simulator' -configuration Debug -sdk iphonesimulator build)",
+      "Bash(xcodebuild -project Oribit.xcodeproj -scheme Oribit -destination 'platform=iOS Simulator,id=E1C88709-154C-4B2F-8115-D1A6FA169A7B' -configuration Debug build)",
+      "Bash(xcodebuild -project Oribit.xcodeproj -scheme Oribit -sdk iphonesimulator -destination 'platform=iOS Simulator,name=iPad \\(10th generation\\)' -configuration Debug build)"
+    ]
+  }
+}
